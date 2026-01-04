@@ -1,0 +1,6 @@
+org\example\java\jms\subscriber\Subscriber.class
+org\example\java\jms\publisher\Publisher.class
+org\example\java\jms\publisher\PublisherDriver.class
+org\example\java\jms\subscriber\SubscriberDriver.class
+org\example\java\jms\BasicJMS.class
+org\example\java\jms\config\JmsConfig.class
